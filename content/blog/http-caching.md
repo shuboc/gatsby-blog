@@ -61,6 +61,18 @@ ETag 是資源表示內容的驗證識別碼，不一定等於應用程式版本
 
 注意：如果中間有 CDN，Browser 可能先向 CDN 驗證；由 CDN 決定是否需要進一步聯繫 origin。
 
+### s-maxage
+
+`s-maxage` 只作用於 Shared Cache（例如 CDN），Private Cache 會忽略它。
+
+例如：
+
+```http
+Cache-Control: public, max-age=0, s-maxage=3600
+```
+
+代表 Browser 通常每次都需要重新驗證，但 CDN 在回應仍 fresh 時，可以直接使用快取，不必重新聯繫 origin。
+
 ## 如何避免 SPA 部署後看到舊版？
 
 核心策略：**固定 URL 的入口 HTML 需要重新驗證；帶有 content hash 的靜態資源可以長期快取。**
