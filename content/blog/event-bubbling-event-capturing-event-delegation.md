@@ -112,7 +112,7 @@ list?.addEventListener('click', e => {
 Counter: <input type="button" value="1" data-counter>
 
 <script>
-  document.addEventListner('click', e => {
+  document.addEventListener('click', e => {
     if (typeof e.target.dataset.counter !== undefined) {
       e.target.value++
     }
