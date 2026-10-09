@@ -61,30 +61,43 @@ form.addEventListener('click', handler, true)
 
 Event delegation指的是：假設同時有很多DOM element都有相同的event handler，與其在每個DOM element上個別附加event handler，不如**利用event bubbling的特性，統一在他們的ancestor的event handler處理。**
 
-舉個例子，假設有個list，按下去的時候要顯示item所代表的資料：
+舉個例子，假設有個 list，按下去的時候要刪除 item：
 
 ```Html
-<ol id="list">
-  <li data-num="1"><em>1</em></li>
-  <li data-num="2"><em>2</em></li>
-  <li data-num="3"><em>3</em></li>
-  <li data-num="4"><em>4</em></li>
-</ol>
+<ul id="todoList">
+  <!-- The ID is stored in the data-id attribute -->
+  <li class="todo-item">
+    <button class="delete-btn" data-id="123">
+      <span>Delete</span>
+    </button>
+  </li>
+  <li class="todo-item">
+    <button class="delete-btn" data-id="456">
+      <span>Delete</span>
+    </button>
+  </li>
+</ul>
+
 ```
 
-雖然可以對個別的`li`附加click event hander，但也可以透過event delegation的方式，統一在`ol`處理：
+雖然可以對個別的 `button` 附加click event handler，但也可以透過event delegation的方式，統一在 `ul` 處理：
 
 ```Javascript
-list.addEventListener('click', e => {
-  // 檢查被按的元件確實在這個list裡面
-  const li = e.target.closest('li')
-  if (!li || !list.contains(li)) return
+list?.addEventListener('click', e => {
+  if (!(e.target instanceof Element)) return;
 
-  alert(li.dataset.num)
+  const btn = e.target.closest<HTMLButtonElement>(
+    "button.delete-btn"
+  );
+
+  if (!btn || !list.contains(btn)) return;
+
+  const productId = btn.dataset.id;
+  if (!productId) return;
+
+  deleteProduct(productId);
 })
 ```
-
-注意`e.target`是實際上觸發click event的DOM element，可能是`li`或是`li`的descendants (如此處的`em`)，所以handler前兩行是為了要檢查這個target是不是在這個`ol`底下。
 
 即使動態增加list item，也不用寫額外的code幫他們新增click event handler，是不是挺方便的！
 
