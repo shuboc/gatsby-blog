@@ -46,7 +46,7 @@ Tag URLs are generated with `lodash.kebabCase`: a tag `"My Topic"` becomes `/tag
 | File | Purpose |
 |------|---------|
 | `src/pages/index.js` | Home page — Bio + stacked post cards |
-| `src/templates/blog-post.js` | Individual post — TOC sidebar, article, Disqus, Facebook widget, prev/next nav |
+| `src/templates/blog-post.js` | Individual post — TOC sidebar, article, Disqus, prev/next nav |
 | `src/templates/tags.js` | Tag archive pages at `/tags/<kebab-case>/` |
 | `src/pages/tags.js` | All-tags index |
 | `src/components/layout.js` | Full-width sage nav bar wrapping every page |

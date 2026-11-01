@@ -85,10 +85,6 @@ const Seo = ({ description, lang, meta, title, image, url, steps, type, datePubl
           content: url,
         },
         {
-          property: 'fb:app_id',
-          content: 1994883547264823,
-        },
-        {
           name: `twitter:card`,
           content: `summary`,
         },
