@@ -10,6 +10,8 @@ module.exports = {
     social: {
       twitter: ``,
       linkedin: `https://www.linkedin.com/in/shubochao/`,
+      github: `https://github.com/shuboc`,
+      resume: `https://www.cake.me/resumes/shubo-resume`,
     },
   },
   plugins: [

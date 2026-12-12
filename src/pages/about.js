@@ -21,6 +21,8 @@ const AboutPage = ({ location }) => {
           }
           social {
             linkedin
+            github
+            resume
           }
         }
       }
@@ -53,6 +55,16 @@ const AboutPage = ({ location }) => {
               rel="noopener noreferrer"
             >
               LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href={social.github} target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href={social.resume} target="_blank" rel="noopener noreferrer">
+              Resume
             </a>
           </li>
         </ul>
