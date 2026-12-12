@@ -8,7 +8,7 @@ date: "2026-12-11"
 
 重點是，大部分是免費的！
 
-提醒：這份清單你不需要全部學完，因為我也沒有😂。
+提醒：這份清單不需要全部學完，因為我也沒有😂。
 
 ## 第一個要問自己的問題
 
@@ -47,7 +47,7 @@ date: "2026-12-11"
 
 ### 實作
 
-- Anthropic 的 [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)：了解 Agent 背後運作的原理，甚至是實作自己的 Agent。
+- ✅ Anthropic 的 [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)：了解 Agent 背後運作的原理，甚至是實作自己的 Agent。
 
 ### Evals
 
@@ -60,3 +60,9 @@ date: "2026-12-11"
 ## 結論
 
 讓我們專注在那些歷久彌新的，而非追逐潮流。
+
+再次溫馨提醒：你不需要學完這份清單上的所有東西。
+
+值得學的東西太多了，但不代表我們就什麼都有必要學。
+
+能夠辨別什麼是現在需要學的，什麼只是因為焦慮驅動可以再等等，也算是軟體工程師的核心技能吧！
